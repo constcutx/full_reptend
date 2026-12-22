@@ -11,7 +11,7 @@ Theorem being checked (article draft, section "Algorithmic complexity"):
 
 Notation (project convention): P prime, b base, T = ord_P(b),
 C = C(P,b) = (b^T - 1)/P;  digits of 1/P:  d_i = floor(b*r_i/P),
-r_0 = 1, r_{i+1} = b*r_i mod P  ("digit counted BEFORE the remainder").
+r_1 = 1, r_{i+1} = b*r_i mod P  ("digit counted BEFORE the remainder").
 
 Checks performed here:
   A. H6 inverse problem on 50 unfolded full-reptend pairs:
