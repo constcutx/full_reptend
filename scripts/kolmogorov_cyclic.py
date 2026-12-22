@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Kolmogorov complexity of the cyclic number C(P,b)  [registry label: M30 / A25].
+Kolmogorov complexity of the cyclic number C(P,b).
 
 Theorem being checked (article draft, section "Algorithmic complexity"):
   (a) K(C(P,b)) <= K(P,b) + O(1) <= log2 P + log2 b + 2*log2*log2(Pb) + O(1)
