@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-M30 (A25 formalization): Kolmogorov complexity of the cyclic number C(P,b).
+Kolmogorov complexity of the cyclic number C(P,b)  [registry label: M30 / A25].
 
 Theorem being checked (article draft, section "Algorithmic complexity"):
   (a) K(C(P,b)) <= K(P,b) + O(1) <= log2 P + log2 b + 2*log2*log2(Pb) + O(1)
@@ -32,7 +32,7 @@ Checks performed here:
   D. "random-looking but simple": bit length of C, K-upper bound, zlib on the
      digit string (which finds no structure), expansion ratios.
 
-Output: summary to stdout, full tables to m30_kolmogorov_results.txt.
+Output: summary to stdout, full tables to kolmogorov_cyclic_results.txt.
 Environment: python3 (3.12) + gmpy2. No external files are modified.
 """
 
@@ -44,7 +44,7 @@ from fractions import Fraction
 import gmpy2
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT_PATH = os.path.join(HERE, "m30_kolmogorov_results.txt")
+OUT_PATH = os.path.join(HERE, "kolmogorov_cyclic_results.txt")
 
 
 # ---------------------------------------------------------------- basics
